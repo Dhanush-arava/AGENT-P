@@ -26,3 +26,7 @@ Dhanush Arava
 Technologies
 
 Python | HTML | OpenAI API
+## Screenshots
+
+![Agent P Home](screenshots/home.png)
+![Agent P Chat](screenshots/chat.png)
