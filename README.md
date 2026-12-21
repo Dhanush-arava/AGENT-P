@@ -28,5 +28,6 @@ Technologies
 Python | HTML | OpenAI API
 ## Screenshots
 
-![Agent P Home](screenshots/home.png)
+![Agent P Homepage](IMG-20261221-WA0008.jpg)
+
 ![Agent P Chat](screenshots/chat.png)
